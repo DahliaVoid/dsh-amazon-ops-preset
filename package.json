@@ -1,0 +1,12 @@
+{
+  "name": "dsh-amazon-ops-preset",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent preset 亚马逊运营 (amazon-ops) — an Amazon-operations analyst Agent with a strict evidence contract, on top of the standard toolset.",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
